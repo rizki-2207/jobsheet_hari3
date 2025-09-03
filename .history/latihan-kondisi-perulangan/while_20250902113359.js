@@ -1,8 +1,0 @@
-let ulang = true;
-
-do {
-  let i = 1;
-  
-  console.log("Menampilkan bilangan genap dari 1 sampai 20:");
- while (condition);
-v

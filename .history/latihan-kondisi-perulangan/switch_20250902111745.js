@@ -1,1 +1,0 @@
-let bulan = 6;

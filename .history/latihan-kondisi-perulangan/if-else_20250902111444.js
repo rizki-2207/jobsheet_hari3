@@ -1,1 +1,0 @@
-let nilai = 83

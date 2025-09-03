@@ -1,1 +1,0 @@
-let jumlah = 0;

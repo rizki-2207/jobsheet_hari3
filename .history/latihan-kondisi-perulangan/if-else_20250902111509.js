@@ -1,7 +1,0 @@
-let nilai = 83;
-
-if (nilai >= 90) {
-    
-} else {
-    
-}
