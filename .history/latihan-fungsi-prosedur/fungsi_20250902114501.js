@@ -1,0 +1,9 @@
+// Fungsi untuk menghitung luas persegi
+function hitungLuas(sisi) {
+    return sisi * sisi;
+}
+
+// Fungsi untuk menghitung keliling persegi
+fu
+//
+//

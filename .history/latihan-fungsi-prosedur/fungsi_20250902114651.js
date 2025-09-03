@@ -1,0 +1,18 @@
+// Fungsi untuk menghitung luas persegi
+function hitungLuas(sisi) {
+    return sisi * sisi;
+}
+
+// Fungsi untuk menghitung keliling persegi
+function hitungKeliling(sisi) {
+    return 4 * sisi;
+}
+
+// Fungsi utama untuk menampilkan hasil
+function tampilkanPersegi(sisi) {
+    console.log("==========Persegi===========");
+    console.log("sisi       :", sisi);
+    console.log("sisi       :", sisi);
+    console.log("sisi       :", sisi);
+}
+//

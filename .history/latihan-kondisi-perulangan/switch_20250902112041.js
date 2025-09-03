@@ -1,0 +1,38 @@
+let bulan = 6;
+let namaBulan;
+
+switch (bulan) {
+    case 1:
+        namaBulan = "Januari";
+        break;
+case 1:
+        namaBulan = "Februari";
+        break;
+case 1:
+        namaBulan = "Maret";
+        break;
+case 1:
+        namaBulan = ""
+        break;
+case 1:
+        
+        break;
+case 1:
+        
+        break;
+case 1:
+        
+        break;
+case 1:
+        
+        break;
+case 1:
+        
+        break;
+case 1:
+        
+        break;
+
+    default:
+        break;
+}

@@ -1,0 +1,7 @@
+let nilai = 83;
+
+if (nilai >= 90) {
+    console.log("Nilai kamu A");
+} else if(){
+    
+}
